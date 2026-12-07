@@ -78,3 +78,4 @@ Sou a **Stefany** e estou construindo minha base na área de tecnologia por meio
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e93,50:7b1fa2,100:2b063b&height=110&section=footer" width="100%" />
 </div>
+
