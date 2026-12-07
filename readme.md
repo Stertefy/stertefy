@@ -23,14 +23,16 @@
 <br/>
 
 <div align="center">
+  <img src="./flores.gif" width="45" alt="Flores" />
   <code>･ﾟ✧ *:･ﾟ✧ ｡･:*:･ﾟ★,｡･:*:･ﾟ☆ ♡ ･ﾟ✧ *:･ﾟ✧</code>
+  <img src="./flores.gif" width="45" alt="Flores" />
 </div>
 
 <br/>
 
 <div align="center">
 
-### ♡ Sobre mim ♡
+### <img src="./flores.gif" width="28" alt="Flor" /> Sobre mim <img src="./flores.gif" width="28" alt="Flor" />
 
 > *"Estou iniciando neste vasto e lindo mundo do desenvolvimento com o meu Curso Técnico em Informática para Internet no SENAI de Floripa."*
 
@@ -41,42 +43,44 @@ Sou a **Stefany** `♡` e estou construindo minha jornada tech pelo **Curso Téc
 <br/>
 
 <div align="center">
-  <code>♡ ── ♥ ── ♡ ── ♥ ── ♡</code>
+  <code>♡ ── ♥ ── ✿ ── ♥ ── ♡</code>
 </div>
 
 <br/>
 
 <div align="center">
 
-### ♥ Tecnologias & áreas de interesse ♥
+### <img src="./flores.gif" width="28" alt="Flor" /> Tecnologias & áreas de interesse <img src="./flores.gif" width="28" alt="Flor" />
 
 <img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github&theme=dark&perline=6" alt="Badges de tecnologias" />
 
 <br/><br/>
 
-`♡ HTML & CSS` • `♥ Sites & Sistemas Web` • `♡ Inteligência Artificial` • `♥ SENAI Floripa`
+`✿ HTML & CSS` • `♥ Sites & Sistemas Web` • `✿ Inteligência Artificial` • `♥ SENAI Floripa`
 
 </div>
 
 <br/>
 
 <div align="center">
+  <img src="./flores.gif" width="45" alt="Flores" />
   <code>･ﾟ✧ ♡ ･ﾟ✧ ♥ ･ﾟ✧ ♡ ･ﾟ✧</code>
+  <img src="./flores.gif" width="45" alt="Flores" />
 </div>
 
 <br/>
 
 <div align="center">
 
-### ♡ Repositório em destaque ♡
+### <img src="./flores.gif" width="28" alt="Flor" /> Repositório em destaque <img src="./flores.gif" width="28" alt="Flor" />
 
-<a href="https://github.com/Stertefy/stertefy/tree/main">
+<a href="https://github.com/Stertefy/stertefy">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Stertefy&repo=stertefy&hide_border=false&border_color=F472B6&bg_color=190729&title_color=F9A8D4&text_color=FCE7F3&icon_color=F472B6" alt="Repositório em destaque" />
 </a>
 
 <br/><br/>
 
-### ♥ Estatísticas & contribuições ♥
+### <img src="./flores.gif" width="28" alt="Flor" /> Estatísticas & contribuições <img src="./flores.gif" width="28" alt="Flor" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=Stertefy&show_icons=true&hide_border=false&border_color=C084FC&bg_color=190729&title_color=F9A8D4&text_color=FCE7F3&icon_color=F472B6&ring_color=F472B6" alt="Estatísticas do GitHub" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stertefy&layout=compact&hide_border=false&border_color=C084FC&bg_color=190729&title_color=F9A8D4&text_color=FCE7F3" alt="Linguagens mais usadas" />
